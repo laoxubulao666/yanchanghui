@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090e20">
+  <meta name="theme-color" content="#101014">
   <meta name="description" content="了解演唱会指南 App 如何保存本机记录、更新演出资料和打开第三方地图，以及官网如何处理访问请求。">
   <meta property="og:type" content="website">
   <meta property="og:title" content="隐私政策｜演唱会指南">
@@ -11,7 +11,7 @@
   <link rel="icon" type="image/png" href="./assets/app-icon.png">
   <link rel="stylesheet" href="./styles.css">
 </head>
-<body>
+<body id="top" class="policy">
   <a class="skip-link" href="#main">跳到正文</a>
   <header class="site-header">
     <div class="wrap header-inner">
@@ -19,51 +19,71 @@
         <img src="./assets/app-icon.png" width="38" height="38" alt="">
         <span>演唱会指南</span>
       </a>
-      <nav aria-label="主导航"><a href="./index.html">返回首页</a></nav>
+      <a href="./index.html" class="button secondary back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg>返回首页</a>
     </div>
   </header>
   <main id="main" class="wrap document">
-    <h1>隐私政策</h1>
-    <p class="document-date">更新于 <time datetime="2026-11-21">2026 年 11 月 21 日</time></p>
+    <h1 class="spark">隐私政策</h1>
+    <p class="document-date">更新于 <time datetime="2026-12-15">2026 年 12 月 15 日</time></p>
     <p class="document-intro">本政策适用于演唱会指南 App 和本官网。使用 App 查看演出、座位图、3D 视角和场馆交通资料，无需注册或登录，也无需提供姓名、手机号或票务订单信息。</p>
 
-    <section aria-labelledby="local-title">
-      <h2 id="local-title">本机记录</h2>
-      <p>App 会在设备上保存最近打开的场次、选中的分区、排号和座号，以及座位图和 3D 视角的显示设置，方便下次继续查看。App 不会把这些浏览记录同步到演出资料更新服务。</p>
-    </section>
+    <div class="document-content">
+      <nav class="outline" aria-label="政策目录">
+        <a href="#local-title">本机记录</a>
+        <a href="#tickets-title">行程、票根与照片</a>
+        <a href="#updates-title">演出资料更新</a>
+        <a href="#maps-title">打开第三方地图</a>
+        <a href="#website-title">浏览本官网</a>
+        <a href="#controls-title">清除本机数据</a>
+        <a href="#policy-title">政策更新</a>
+      </nav>
+      <div>
+        <section aria-labelledby="local-title">
+          <h2 id="local-title">本机记录</h2>
+          <p>App 会在设备上保存最近打开的场次、选中的分区、排号和座号，以及座位图和 3D 视角的显示设置，方便下次继续查看。App 不会把这些浏览记录同步到演出资料更新服务。</p>
+        </section>
 
-    <section aria-labelledby="updates-title">
-      <h2 id="updates-title">演出资料更新</h2>
-      <p>支持联网更新的 App 版本会在检查更新或下载所需座位图时，请求相应的演出目录或座位图文件。更新服务及其托管服务会处理 IP 地址和请求的文件地址等网络信息，以响应请求。下载的资料会缓存在设备上，方便再次查看。</p>
-    </section>
+        <section aria-labelledby="tickets-title">
+          <h2 id="tickets-title">行程、票根与照片</h2>
+          <p>在支持票根的版本中，你可以手动记录演出，也可以在拍照或导入时允许 App 使用相机或读取所选图片。iOS 版会在设备上识别票面文字，供你核对日期、时间和座位。拒绝授权后仍可手动填写。</p>
+          <p>行程、票面副本、照片和故事保存在设备上。App 不会把这些内容上传到演出资料更新服务。你可以移除行程，或在「我的票根」中删除票根及关联故事。删除 App 内的记录不会删除系统相册里的原图或已导出的图片。</p>
+          <p>你可以主动将纪念票保存到系统相册或通过系统分享。分享预览不包含原票、单独填写的区排座和故事。自填的演出名称、场馆等文字或自选背景照片可能包含个人信息，请在分享前检查预览。分享后，接收方应用或服务会按其规则处理图片。</p>
+        </section>
 
-    <section aria-labelledby="maps-title">
-      <h2 id="maps-title">打开第三方地图</h2>
-      <p>当你在场馆交通页选择打开地图时，App 会将所选地点名称，以及查询所需的城市、出行方式或线路名称交给外部地图应用或网页。演唱会指南 App 不会请求设备的定位权限。若外部地图需要以你当前的位置规划路线，由该地图服务按其隐私政策处理，你可以在设备或浏览器的设置中管理其定位权限。</p>
-      <p>实际打开的地图服务取决于你的设备和已安装的应用。你可以查阅相应服务的隐私政策。</p>
-      <ul class="document-links">
-        <li><a href="https://cache.amap.com/h5/h5/publish/238/index.html">高德地图</a></li>
-        <li><a href="https://map.baidu.com/zt/client/privacy/index.html">百度地图</a></li>
-        <li><a href="https://map.wap.qq.com/app/protocol/privacy.html">腾讯地图</a></li>
-        <li><a href="https://www.apple.com/legal/privacy/data/zh-cn/apple-maps/">Apple 地图</a></li>
-        <li><a href="https://policies.google.com/privacy?hl=zh-CN">Google 地图</a></li>
-      </ul>
-    </section>
+        <section aria-labelledby="updates-title">
+          <h2 id="updates-title">演出资料更新</h2>
+          <p>支持联网更新的 App 版本会在检查更新或下载所需座位图时，请求相应的演出目录或座位图文件。更新服务及其托管服务会处理 IP 地址和请求的文件地址等网络信息，以响应请求。下载的资料会缓存在设备上，方便再次查看。</p>
+        </section>
 
-    <section aria-labelledby="website-title">
-      <h2 id="website-title">浏览本官网</h2>
-      <p>浏览官网无需注册或登录。页面不提供个人信息表单，也不加载广告或访客追踪脚本。网站托管服务为提供页面和图片，会处理 IP 地址、请求时间、页面地址和浏览器信息等常规访问数据。访问日志的保存取决于托管服务的设置。</p>
-    </section>
+        <section aria-labelledby="maps-title">
+          <h2 id="maps-title">打开第三方地图</h2>
+          <p>当你在场馆交通页选择打开地图时，App 会将所选地点名称，以及查询所需的城市、出行方式或线路名称交给外部地图应用或网页。演唱会指南 App 不会请求设备的定位权限。若外部地图需要以你当前的位置规划路线，由该地图服务按其隐私政策处理，你可以在设备或浏览器的设置中管理其定位权限。</p>
+          <p>实际打开的地图服务取决于你的设备和已安装的应用。你可以查阅相应服务的隐私政策。</p>
+          <ul class="document-links">
+            <li><a href="https://cache.amap.com/h5/h5/publish/238/index.html">高德地图</a></li>
+            <li><a href="https://map.baidu.com/zt/client/privacy/index.html">百度地图</a></li>
+            <li><a href="https://map.wap.qq.com/app/protocol/privacy.html">腾讯地图</a></li>
+            <li><a href="https://www.apple.com/legal/privacy/data/zh-cn/apple-maps/">Apple 地图</a></li>
+            <li><a href="https://policies.google.com/privacy?hl=zh-CN">Google 地图</a></li>
+          </ul>
+        </section>
 
-    <section aria-labelledby="controls-title">
-      <h2 id="controls-title">清除本机数据</h2>
-      <p>你可以在 Android 的应用设置中清除「演唱会指南」的存储数据，或在 iPhone 的「设置 → 通用 → iPhone 储存空间」中选择「演唱会指南」，然后选择「删除 App」。清除后，本机的最近场次、座位和视角记录以及已下载的资料会一并移除。</p>
-    </section>
+        <section aria-labelledby="website-title">
+          <h2 id="website-title">浏览本官网</h2>
+          <p>浏览官网无需注册或登录。页面不提供个人信息表单，也不加载广告或访客追踪脚本。网站托管服务为提供页面和图片，会处理 IP 地址、请求时间、页面地址和浏览器信息等常规访问数据。访问日志的保存取决于托管服务的设置。</p>
+        </section>
 
-    <section aria-labelledby="policy-title">
-      <h2 id="policy-title">政策更新</h2>
-      <p>如果本政策更新，我们会在本页公布修订内容，并标注最新的更新日期。</p>
-    </section>
+        <section aria-labelledby="controls-title">
+          <h2 id="controls-title">清除本机数据</h2>
+          <p>你可以在 Android 的应用设置中清除「演唱会指南」的存储数据，或在 iPhone 的「设置 → 通用 → iPhone 储存空间」中选择「演唱会指南」，然后选择「删除 App」。清除后，App 内的行程、票根、照片故事、最近场次、座位和视角记录以及已下载的资料会一并移除。</p>
+        </section>
+
+        <section aria-labelledby="policy-title">
+          <h2 id="policy-title">政策更新</h2>
+          <p>如果本政策更新，我们会在本页公布修订内容，并标注最新的更新日期。</p>
+        </section>
+      </div>
+    </div>
   </main>
   <footer class="site-footer">
     <div class="wrap footer-inner">
@@ -72,6 +92,7 @@
         <span>演唱会指南</span>
       </a>
       <a href="./index.html#faq">常见问题</a>
+      <a href="#top" class="round up" aria-label="回到顶部"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
     </div>
   </footer>
 </body>

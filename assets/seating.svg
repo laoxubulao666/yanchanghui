@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-325 -335 650 670" fill="none">
+  <defs>
+    <radialGradient id="wash">
+      <stop offset=".2" stop-color="#dfff47" stop-opacity=".11"/>
+      <stop offset="1" stop-color="#dfff47" stop-opacity="0"/>
+    </radialGradient>
+    <g id="stands" stroke="#b5b5ba" opacity=".36">
+      <circle r="198" stroke-dasharray="53 9"/>
+      <circle r="216" stroke-dasharray="59 9"/>
+      <circle r="230" stroke-dasharray="62 10"/>
+      <circle r="253" stroke-dasharray="69 10"/>
+      <circle r="268" stroke-dasharray="74 10"/>
+      <circle r="283" stroke-dasharray="78 11"/>
+    </g>
+  </defs>
+  <circle r="325" fill="url(#wash)"/>
+  <g transform="scale(1 1.1)" stroke-width=".7">
+    <use href="#stands"/>
+    <circle r="207" stroke="#b5b5ba" stroke-opacity=".16" stroke-width="12" stroke-dasharray="2 4"/>
+    <circle r="261" stroke="#b5b5ba" stroke-opacity=".13" stroke-width="10" stroke-dasharray="2 5"/>
+    <circle r="300" stroke="#b5b5ba" stroke-opacity=".18"/>
+    <path d="M-180 0h-130M180 0h130M-286-93l114 37M286 93 172 56M286-93 172-56M-286 93l114-37" stroke="#b5b5ba" opacity=".25"/>
+    <path d="M-229-109q-15 29-19 59" stroke="#dfff47" stroke-width="8"/>
+    <circle cx="-240" cy="-81" r="7" fill="#dfff47" stroke="#101014" stroke-width="3"/>
+  </g>
+</svg>
